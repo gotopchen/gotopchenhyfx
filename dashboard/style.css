@@ -1,0 +1,277 @@
+/* ———————————————————— 禅意素雅 — 水墨主题 ———————————————————— */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap');
+
+/* ——— 根变量 ——— */
+:root {
+    --paper:        #f8f4ec;
+    --paper-dark:   #efe8da;
+    --ink:          #2c2416;
+    --ink-light:    #6b5e4a;
+    --ink-muted:    #9b8e7a;
+    --accent:       #7a8a7a;
+    --accent-light: #b8c8b8;
+    --gold:         #c4a056;
+    --gold-light:   #e8d5a3;
+    --bamboo:       #8a9a6a;
+    --water:        #a8b8c8;
+    --stone:        #d5cec0;
+    --white:        #fefcf8;
+    --red-ink:      #c1554a;
+    --border:       #e5ded0;
+    --shadow:       0 2px 16px rgba(44, 36, 22, 0.06);
+}
+
+/* ——— 全局 ——— */
+#MainMenu, footer, header[data-testid="stHeader"] {
+    visibility: hidden;
+    height: 0;
+}
+
+body, .main, .stApp {
+    background-color: var(--paper) !important;
+    color: var(--ink);
+    font-family: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+}
+
+.stApp {
+    background-image:
+        radial-gradient(ellipse at 15% 5%, rgba(196, 160, 86, 0.04) 0%, transparent 50%),
+        radial-gradient(ellipse at 85% 95%, rgba(122, 138, 122, 0.04) 0%, transparent 50%);
+}
+
+/* ——— 标题 ——— */
+h1 {
+    font-family: 'Noto Serif SC', 'SimSun', serif !important;
+    font-weight: 600 !important;
+    font-size: 2.2rem !important;
+    color: var(--ink) !important;
+    letter-spacing: 0.08em;
+    text-align: center;
+    padding: 1.5rem 0 0.3rem;
+    margin-bottom: 0;
+}
+
+h2 {
+    font-family: 'Noto Serif SC', serif !important;
+    font-weight: 500 !important;
+    font-size: 1.3rem !important;
+    color: var(--ink-light) !important;
+    letter-spacing: 0.05em;
+}
+
+h3 {
+    font-family: 'Noto Serif SC', serif !important;
+    font-weight: 500 !important;
+    font-size: 1.1rem !important;
+    color: var(--ink-light) !important;
+    letter-spacing: 0.04em;
+}
+
+/* ——— 副标题 ——— */
+.st-caption, .st-emotion-cache-1dj7o3e {
+    color: var(--ink-muted) !important;
+    text-align: center;
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+}
+
+/* ——— 卡片容器 ——— */
+div[data-testid="stVerticalBlock"] > div[data-testid="stVerticalBlock"] {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.2rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 0.8rem;
+}
+
+div[data-testid="stTabs"] {
+    background: transparent;
+}
+
+/* ——— 标签页 ——— */
+button[data-baseweb="tab"] {
+    font-family: 'Noto Serif SC', serif !important;
+    font-size: 0.95rem !important;
+    letter-spacing: 0.04em;
+    color: var(--ink-muted) !important;
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 2px solid transparent !important;
+    border-radius: 0 !important;
+    padding: 0.6rem 1.2rem !important;
+    transition: all 0.3s ease;
+}
+
+button[data-baseweb="tab"]:hover {
+    color: var(--ink) !important;
+    border-bottom-color: var(--stone) !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    color: var(--ink) !important;
+    font-weight: 600 !important;
+    border-bottom-color: var(--accent) !important;
+}
+
+/* ——— 指标卡片 ——— */
+div[data-testid="stMetric"] {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent-light);
+    border-radius: 6px;
+    padding: 0.8rem 1rem;
+    box-shadow: var(--shadow);
+}
+
+div[data-testid="stMetric"] label {
+    font-family: 'Noto Serif SC', serif !important;
+    font-size: 0.8rem;
+    color: var(--ink-muted) !important;
+    letter-spacing: 0.04em;
+}
+
+div[data-testid="stMetric"] div[data-testid="stMetricValue"] {
+    font-family: 'Noto Sans SC', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--ink);
+}
+
+/* ——— 数据表格 ——— */
+div[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+div[data-testid="stDataFrame"] th {
+    background: var(--paper-dark) !important;
+    color: var(--ink-light) !important;
+    font-family: 'Noto Serif SC', serif !important;
+    font-weight: 500 !important;
+    font-size: 0.82rem !important;
+    letter-spacing: 0.04em;
+    padding: 0.6rem 0.8rem !important;
+}
+
+div[data-testid="stDataFrame"] td {
+    background: var(--white) !important;
+    color: var(--ink) !important;
+    font-size: 0.82rem;
+    padding: 0.4rem 0.8rem !important;
+}
+
+/* ——— 按钮 ——— */
+button[kind="secondary"], button[data-baseweb="button"] {
+    background: var(--white) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 4px !important;
+    color: var(--ink-light) !important;
+    font-family: 'Noto Serif SC', serif !important;
+    letter-spacing: 0.03em;
+    transition: all 0.3s ease;
+}
+
+button[kind="secondary"]:hover, button[data-baseweb="button"]:hover {
+    border-color: var(--accent) !important;
+    color: var(--ink) !important;
+    background: var(--paper-dark) !important;
+}
+
+/* ——— Select/Multiselect ——— */
+div[data-baseweb="select"] {
+    font-family: 'Noto Sans SC', sans-serif;
+}
+
+/* ——— Sidebar ——— */
+section[data-testid="stSidebar"] {
+    background: var(--paper-dark) !important;
+    border-right: 1px solid var(--border);
+}
+
+section[data-testid="stSidebar"] .st-emotion-cache-1cypcdn {
+    background: transparent;
+}
+
+section[data-testid="stSidebar"] h2 {
+    font-family: 'Noto Serif SC', serif !important;
+    color: var(--ink) !important;
+}
+
+section[data-testid="stSidebar"] button {
+    background: var(--white) !important;
+    width: 100%;
+}
+
+/* ——— 消息/警告 ——— */
+div[data-testid="stAlert"] {
+    border-radius: 6px;
+    font-family: 'Noto Sans SC', sans-serif;
+}
+
+.stWarning {
+    background: #fef9e7 !important;
+    border: 1px solid var(--gold-light) !important;
+    color: var(--ink-light) !important;
+}
+
+.stInfo {
+    background: #f0f4f0 !important;
+    border: 1px solid var(--accent-light) !important;
+    color: var(--ink-light) !important;
+}
+
+.stError {
+    background: #fdf0ee !important;
+    border: 1px solid #e8c8c4 !important;
+    color: var(--red-ink) !important;
+}
+
+/* ——— 滚动条 ——— */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--paper);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--stone);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--ink-muted);
+}
+
+/* ——— 分隔线 ——— */
+hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 1rem 0;
+}
+
+/* ——— 装饰水印 ——— */
+.stApp::before {
+    content: "";
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    width: 80px;
+    height: 80px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='none' stroke='%23d5cec0' stroke-width='0.5'/%3E%3Ccircle cx='50' cy='50' r='38' fill='none' stroke='%23d5cec0' stroke-width='0.3'/%3E%3Ccircle cx='50' cy='50' r='28' fill='none' stroke='%23d5cec0' stroke-width='0.3'/%3E%3C/svg%3E");
+    opacity: 0.5;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* ——— Plotly 图表容器 ——— */
+div[data-testid="stPlotlyChart"] {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
